@@ -1,0 +1,6 @@
+{
+  "name": "Apna Packers & Movers",
+  "description": "Full-featured Packers & Movers business app for India with Customer booking, Owner Admin dashboard, Driver job management, dynamic pricing, UPI/Razorpay/COD payments, and Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
